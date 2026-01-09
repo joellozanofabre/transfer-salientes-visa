@@ -1,0 +1,211 @@
+2026-01-08T20:48:53,165 [] [] [] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-01-08T20:48:53,203 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Starting SalientesApplication using Java 21.0.9 with PID 396967 (/home/jlf/projects/visab2bconnect/salientes/target/classes started by jlf in /home/jlf/projects/visab2bconnect/salientes)
+2026-01-08T20:48:53,204 [] [] [] DEBUG com.ficohsa.salientes.SalientesApplication - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-01-08T20:48:53,205 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - The following 1 profile is active: "dev"
+2026-01-08T20:48:53,822 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-08T20:48:53,998 [] [] [] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:visadb user=SA
+2026-01-08T20:48:54,000 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-08T20:48:54,260 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-01-08T20:48:54,271 [] [] [] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-01-08T20:48:54,272 [] [] [] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-01-08T20:48:54,272 [] [] [] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-01-08T20:48:54,273 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-01-08T20:48:54,273 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-01-08T20:48:54,274 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-01-08T20:48:54,274 [] [] [] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@3becc950
+2026-01-08T20:48:54,317 [] [] [] DEBUG org.springframework.batch.core.configuration.support.JobRegistrySmartInitializingSingleton - Registering job: visaFileGenerationJob
+2026-01-08T20:48:54,335 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2026-01-08T20:48:54,336 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-01-08T20:48:54,342 [] [] [] INFO  com.ficohsa.salientes.infrastructure.log.LoggingConfig - ✅ Log4j2 está funcionando correctamente
+2026-01-08T20:48:54,343 [] [] [] DEBUG com.ficohsa.salientes.infrastructure.log.LoggingConfig - 🔍 Este es un mensaje DEBUG
+2026-01-08T20:48:54,343 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Started SalientesApplication in 1.567 seconds (process running for 2.012)
+2026-01-08T20:48:54,348 [] [] [] INFO  org.springframework.boot.autoconfigure.batch.JobLauncherApplicationRunner - Running default command line with: []
+2026-01-08T20:48:54,402 [] [] [] INFO  org.springframework.batch.core.launch.support.TaskExecutorJobLauncher - Job: [SimpleJob: [name=visaFileGenerationJob]] launched with the following parameters: [{}]
+2026-01-08T20:48:54,404 [] [] [] DEBUG org.springframework.batch.core.job.AbstractJob - Job execution starting: JobExecution: id=1, version=0, startTime=null, endTime=null, lastUpdated=2026-01-08T20:48:54.393299207, status=STARTING, exitStatus=exitCode=UNKNOWN;exitDescription=, job=[JobInstance: id=1, version=0, Job=[visaFileGenerationJob]], jobParameters=[{}]
+2026-01-08T20:48:54,440 [SPRING_BATCH] [FICOHSA] [JOB-1] INFO  org.springframework.batch.core.job.SimpleStepHandler - Executing step: [generateVisaFileStep]
+2026-01-08T20:48:54,441 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.AbstractStep - Executing: id=1
+2026-01-08T20:48:54,452 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Starting repeat context.
+2026-01-08T20:48:54,452 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=1
+2026-01-08T20:48:54,453 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.scope.context.StepContextRepeatCallback - Preparing chunk execution for StepContext: org.springframework.batch.core.scope.context.StepContext@61191222
+2026-01-08T20:48:54,453 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.scope.context.StepContextRepeatCallback - Chunk execution starting: queue size=0
+2026-01-08T20:48:54,455 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Starting repeat context.
+2026-01-08T20:48:54,456 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=1
+2026-01-08T20:48:54,461 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=2
+2026-01-08T20:48:54,463 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=3
+2026-01-08T20:48:54,465 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=4
+2026-01-08T20:48:54,466 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat operation about to start at count=5
+2026-01-08T20:48:54,467 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat is complete according to policy and result value.
+2026-01-08T20:48:54,472 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.item.ChunkOrientedTasklet - Inputs not busy, ended: true
+2026-01-08T20:48:54,481 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.tasklet.TaskletStep - Applying contribution: [StepContribution: read=4, written=0, filtered=4, readSkips=0, writeSkips=0, processSkips=0, exitStatus=EXECUTING]
+2026-01-08T20:48:54,482 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.tasklet.TaskletStep - Saving step execution before commit: StepExecution: id=1, version=1, name=generateVisaFileStep, status=STARTED, exitStatus=EXECUTING, readCount=4, filterCount=4, writeCount=0 readSkipCount=0, writeSkipCount=0, processSkipCount=0, commitCount=1, rollbackCount=0, exitDescription=
+2026-01-08T20:48:54,486 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.repeat.support.RepeatTemplate - Repeat is complete according to policy and result value.
+2026-01-08T20:48:54,486 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.AbstractStep - Step execution success: id=1
+2026-01-08T20:48:54,488 [SPRING_BATCH] [FICOHSA] [JOB-1] INFO  org.springframework.batch.core.step.AbstractStep - Step: [generateVisaFileStep] executed in 45ms
+2026-01-08T20:48:54,492 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.step.AbstractStep - Step execution complete: StepExecution: id=1, version=3, name=generateVisaFileStep, status=COMPLETED, exitStatus=COMPLETED, readCount=4, filterCount=4, writeCount=0 readSkipCount=0, writeSkipCount=0, processSkipCount=0, commitCount=1, rollbackCount=0
+2026-01-08T20:48:54,495 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.job.AbstractJob - Upgrading JobExecution status: StepExecution: id=1, version=3, name=generateVisaFileStep, status=COMPLETED, exitStatus=COMPLETED, readCount=4, filterCount=4, writeCount=0 readSkipCount=0, writeSkipCount=0, processSkipCount=0, commitCount=1, rollbackCount=0, exitDescription=
+2026-01-08T20:48:54,496 [SPRING_BATCH] [FICOHSA] [JOB-1] DEBUG org.springframework.batch.core.job.AbstractJob - Job execution complete: JobExecution: id=1, version=1, startTime=2026-01-08T20:48:54.416137874, endTime=null, lastUpdated=2026-01-08T20:48:54.416453665, status=COMPLETED, exitStatus=exitCode=COMPLETED;exitDescription=, job=[JobInstance: id=1, version=0, Job=[visaFileGenerationJob]], jobParameters=[{}]
+2026-01-08T20:48:54,504 [] [] [] INFO  org.springframework.batch.core.launch.support.TaskExecutorJobLauncher - Job: [SimpleJob: [name=visaFileGenerationJob]] completed with the following parameters: [{}] and the following status: [COMPLETED] in 81ms
+2026-01-08T20:48:54,505 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === INICIANDO PRUEBA DE LOGS ===
+2026-01-08T20:48:54,506 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [CONSOLE] Este mensaje debe aparecer en consola
+2026-01-08T20:48:54,506 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BATCH] Este mensaje debe ir a batch.log
+2026-01-08T20:48:54,506 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BUSINESS] Este mensaje debe ir a business.log
+2026-01-08T20:48:54,506 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [FILE] Este mensaje debe ir a salientes.log
+2026-01-08T20:48:54,506 [LOG_TESTER] [FICOHSA] [TEST-123] DEBUG com.ficohsa.salientes.infrastructure.log.LogTester - DEBUG - No debería aparecer si level es INFO
+2026-01-08T20:48:54,507 [LOG_TESTER] [FICOHSA] [TEST-123] WARN  com.ficohsa.salientes.infrastructure.log.LogTester - WARN - Este sí debería aparecer
+2026-01-08T20:48:54,507 [LOG_TESTER] [FICOHSA] [TEST-123] ERROR com.ficohsa.salientes.infrastructure.log.LogTester - ERROR - Este sí debería aparecer
+2026-01-08T20:48:54,507 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === FIN PRUEBA DE LOGS ===
+2026-01-08T20:48:54,513 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:48:54,514 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2026-01-08T20:48:54,515 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-08T20:48:54,515 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:48:54,515 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-01-08T20:48:54,516 [] [] [] DEBUG org.springframework.batch.core.configuration.support.JobRegistrySmartInitializingSingleton - Unregistering job: visaFileGenerationJob
+2026-01-08T20:48:54,517 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-08T20:48:54,521 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-08T20:49:23,612 [] [] [] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-01-08T20:49:23,649 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Starting SalientesApplication using Java 21.0.9 with PID 397371 (/home/jlf/projects/visab2bconnect/salientes/target/classes started by jlf in /home/jlf/projects/visab2bconnect/salientes)
+2026-01-08T20:49:23,651 [] [] [] DEBUG com.ficohsa.salientes.SalientesApplication - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-01-08T20:49:23,653 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - The following 1 profile is active: "dev"
+2026-01-08T20:49:24,275 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-08T20:49:24,459 [] [] [] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:visadb user=SA
+2026-01-08T20:49:24,461 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-08T20:49:24,753 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-01-08T20:49:24,763 [] [] [] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-01-08T20:49:24,763 [] [] [] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-01-08T20:49:24,765 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2026-01-08T20:49:24,768 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2026-01-08T20:49:24,769 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2026-01-08T20:49:24,770 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-01-08T20:49:24,770 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-01-08T20:49:24,771 [] [] [] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@36068727
+2026-01-08T20:49:24,848 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2026-01-08T20:49:24,850 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2026-01-08T20:49:24,852 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2026-01-08T20:49:24,852 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovery complete.
+2026-01-08T20:49:24,853 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2026-01-08T20:49:24,853 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2026-01-08T20:49:24,855 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-01-08T20:49:24,860 [] [] [] INFO  com.ficohsa.salientes.infrastructure.log.LoggingConfig - ✅ Log4j2 está funcionando correctamente
+2026-01-08T20:49:24,861 [] [] [] DEBUG com.ficohsa.salientes.infrastructure.log.LoggingConfig - 🔍 Este es un mensaje DEBUG
+2026-01-08T20:49:24,862 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Started SalientesApplication in 1.721 seconds (process running for 2.233)
+2026-01-08T20:49:24,866 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === INICIANDO PRUEBA DE LOGS ===
+2026-01-08T20:49:24,867 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [CONSOLE] Este mensaje debe aparecer en consola
+2026-01-08T20:49:24,867 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BATCH] Este mensaje debe ir a batch.log
+2026-01-08T20:49:24,867 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BUSINESS] Este mensaje debe ir a business.log
+2026-01-08T20:49:24,868 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [FILE] Este mensaje debe ir a salientes.log
+2026-01-08T20:49:24,868 [LOG_TESTER] [FICOHSA] [TEST-123] DEBUG com.ficohsa.salientes.infrastructure.log.LogTester - DEBUG - No debería aparecer si level es INFO
+2026-01-08T20:49:24,868 [LOG_TESTER] [FICOHSA] [TEST-123] WARN  com.ficohsa.salientes.infrastructure.log.LogTester - WARN - Este sí debería aparecer
+2026-01-08T20:49:24,869 [LOG_TESTER] [FICOHSA] [TEST-123] ERROR com.ficohsa.salientes.infrastructure.log.LogTester - ERROR - Este sí debería aparecer
+2026-01-08T20:49:24,869 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === FIN PRUEBA DE LOGS ===
+2026-01-08T20:49:24,874 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:49:24,875 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2026-01-08T20:49:24,876 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-08T20:49:24,876 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:49:24,877 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-01-08T20:49:24,879 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-08T20:49:24,882 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-08T20:49:54,169 [] [] [] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-01-08T20:49:54,208 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Starting SalientesApplication using Java 21.0.9 with PID 397791 (/home/jlf/projects/visab2bconnect/salientes/target/classes started by jlf in /home/jlf/projects/visab2bconnect/salientes)
+2026-01-08T20:49:54,209 [] [] [] DEBUG com.ficohsa.salientes.SalientesApplication - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-01-08T20:49:54,210 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - The following 1 profile is active: "dev"
+2026-01-08T20:49:54,849 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-08T20:49:55,023 [] [] [] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:visadb user=SA
+2026-01-08T20:49:55,024 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-08T20:49:55,320 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-01-08T20:49:55,328 [] [] [] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-01-08T20:49:55,328 [] [] [] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-01-08T20:49:55,330 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2026-01-08T20:49:55,332 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2026-01-08T20:49:55,333 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2026-01-08T20:49:55,333 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-01-08T20:49:55,333 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-01-08T20:49:55,334 [] [] [] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@134f8ef6
+2026-01-08T20:49:55,421 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2026-01-08T20:49:55,424 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2026-01-08T20:49:55,426 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2026-01-08T20:49:55,426 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovery complete.
+2026-01-08T20:49:55,427 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2026-01-08T20:49:55,428 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2026-01-08T20:49:55,430 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-01-08T20:49:55,435 [] [] [] INFO  com.ficohsa.salientes.infrastructure.log.LoggingConfig - ✅ Log4j2 está funcionando correctamente
+2026-01-08T20:49:55,436 [] [] [] DEBUG com.ficohsa.salientes.infrastructure.log.LoggingConfig - 🔍 Este es un mensaje DEBUG
+2026-01-08T20:49:55,436 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Started SalientesApplication in 1.741 seconds (process running for 2.18)
+2026-01-08T20:49:55,440 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === INICIANDO PRUEBA DE LOGS ===
+2026-01-08T20:49:55,440 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [CONSOLE] Este mensaje debe aparecer en consola
+2026-01-08T20:49:55,440 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BATCH] Este mensaje debe ir a batch.log
+2026-01-08T20:49:55,441 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BUSINESS] Este mensaje debe ir a business.log
+2026-01-08T20:49:55,441 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [FILE] Este mensaje debe ir a salientes.log
+2026-01-08T20:49:55,442 [LOG_TESTER] [FICOHSA] [TEST-123] DEBUG com.ficohsa.salientes.infrastructure.log.LogTester - DEBUG - No debería aparecer si level es INFO
+2026-01-08T20:49:55,442 [LOG_TESTER] [FICOHSA] [TEST-123] WARN  com.ficohsa.salientes.infrastructure.log.LogTester - WARN - Este sí debería aparecer
+2026-01-08T20:49:55,443 [LOG_TESTER] [FICOHSA] [TEST-123] ERROR com.ficohsa.salientes.infrastructure.log.LogTester - ERROR - Este sí debería aparecer
+2026-01-08T20:49:55,443 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === FIN PRUEBA DE LOGS ===
+2026-01-08T20:51:17,351 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:51:17,352 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2026-01-08T20:51:17,353 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-01-08T20:51:17,353 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-01-08T20:51:17,353 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-01-08T20:51:17,354 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-08T20:51:17,357 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-08T20:55:32,852 [] [] [] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2026-01-08T20:55:32,888 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Starting SalientesApplication using Java 21.0.9 with PID 400556 (/home/jlf/projects/visab2bconnect/salientes/target/classes started by jlf in /home/jlf/projects/visab2bconnect/salientes)
+2026-01-08T20:55:32,889 [] [] [] DEBUG com.ficohsa.salientes.SalientesApplication - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-01-08T20:55:32,890 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - The following 1 profile is active: "dev"
+2026-01-08T20:55:33,490 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-08T20:55:33,655 [] [] [] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:visadb user=SA
+2026-01-08T20:55:33,656 [] [] [] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-08T20:55:33,934 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-01-08T20:55:33,941 [] [] [] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-01-08T20:55:33,942 [] [] [] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-01-08T20:55:33,943 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2026-01-08T20:55:33,945 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2026-01-08T20:55:33,947 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'SalientesScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2026-01-08T20:55:33,947 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'SalientesScheduler' initialized from an externally provided properties instance.
+2026-01-08T20:55:33,947 [] [] [] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-01-08T20:55:33,948 [] [] [] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4a1a256d
+2026-01-08T20:55:34,026 [] [] [] INFO  org.springframework.scheduling.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2026-01-08T20:55:34,029 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2026-01-08T20:55:34,031 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2026-01-08T20:55:34,031 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Recovery complete.
+2026-01-08T20:55:34,032 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2026-01-08T20:55:34,033 [] [] [] INFO  org.springframework.scheduling.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2026-01-08T20:55:34,035 [] [] [] INFO  org.quartz.core.QuartzScheduler - Scheduler SalientesScheduler_$_NON_CLUSTERED started.
+2026-01-08T20:55:34,041 [] [] [] INFO  com.ficohsa.salientes.infrastructure.log.LoggingConfig - ✅ Log4j2 está funcionando correctamente
+2026-01-08T20:55:34,042 [] [] [] DEBUG com.ficohsa.salientes.infrastructure.log.LoggingConfig - 🔍 Este es un mensaje DEBUG
+2026-01-08T20:55:34,043 [] [] [] INFO  com.ficohsa.salientes.SalientesApplication - Started SalientesApplication in 1.576 seconds (process running for 2.019)
+2026-01-08T20:55:34,046 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === INICIANDO PRUEBA DE LOGS ===
+2026-01-08T20:55:34,046 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [CONSOLE] Este mensaje debe aparecer en consola
+2026-01-08T20:55:34,047 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BATCH] Este mensaje debe ir a batch.log
+2026-01-08T20:55:34,047 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [BUSINESS] Este mensaje debe ir a business.log
+2026-01-08T20:55:34,048 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - [FILE] Este mensaje debe ir a salientes.log
+2026-01-08T20:55:34,048 [LOG_TESTER] [FICOHSA] [TEST-123] DEBUG com.ficohsa.salientes.infrastructure.log.LogTester - DEBUG - No debería aparecer si level es INFO
+2026-01-08T20:55:34,049 [LOG_TESTER] [FICOHSA] [TEST-123] WARN  com.ficohsa.salientes.infrastructure.log.LogTester - WARN - Este sí debería aparecer
+2026-01-08T20:55:34,049 [LOG_TESTER] [FICOHSA] [TEST-123] ERROR com.ficohsa.salientes.infrastructure.log.LogTester - ERROR - Este sí debería aparecer
+2026-01-08T20:55:34,049 [LOG_TESTER] [FICOHSA] [TEST-123] INFO  com.ficohsa.salientes.infrastructure.log.LogTester - === FIN PRUEBA DE LOGS ===

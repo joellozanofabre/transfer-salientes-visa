@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    hikari:
+      maximum-pool-size: 10       # Batch + seguridad
+      minimum-idle: 3
+      connection-timeout: 30000
+      idle-timeout: 30000
+      max-lifetime: 1800000       # 30 min
+
+logging:
+  level:
+    org.springframework.jdbc.core.JdbcTemplate: WARN  # En prod, DEBUG demasiado verbose
+    org.springframework.batch: INFO
+    com.ficohsa.salientes: INFO
+
+management:
+  tracing:
+    sampling:
+      probability: 0.1  # Solo 10% de trazas en prod
+    baggage:
+      remote-fields: "clientId,executionId,scheduler"  # Propaga estos campos

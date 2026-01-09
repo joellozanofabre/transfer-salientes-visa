@@ -1,0 +1,24 @@
+# src/main/resources/application-otel.yaml
+spring:
+  config:
+    import: application-dev.yaml  # Importa la configuración dev
+
+# OVERRIDE: Configuración específica para OpenTelemetry
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+
+# Forzar logging exporter en lugar de OTLP
+opentelemetry:
+  traces:
+    exporter: logging
+  metrics:
+    exporter: logging
+  logs:
+    exporter: logging
+  
+  # Deshabilitar OTLP completamente
+  exporter:
+    otlp:
+      enabled: false

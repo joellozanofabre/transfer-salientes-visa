@@ -1,0 +1,13 @@
+2026-01-08T20:48:54,111 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO STEP: generateVisaFileStep
+2026-01-08T20:48:54,140 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO JOB: visaFileGenerationJob
+2026-01-08T20:48:54,468 [SPRING_BATCH] [FICOHSA] [JOB-1] WARN  com.ficohsa.salientes.infrastructure.batch.processors.VisaTransactionProcessor - Transacción TXN002 no válida para Visa
+2026-01-08T20:48:54,469 [SPRING_BATCH] [FICOHSA] [JOB-1] WARN  com.ficohsa.salientes.infrastructure.batch.processors.VisaTransactionProcessor - Transacción TXN003 no válida para Visa
+2026-01-08T20:48:54,470 [SPRING_BATCH] [FICOHSA] [JOB-1] WARN  com.ficohsa.salientes.infrastructure.batch.processors.VisaTransactionProcessor - Transacción TXN004 no válida para Visa
+2026-01-08T20:48:54,470 [SPRING_BATCH] [FICOHSA] [JOB-1] WARN  com.ficohsa.salientes.infrastructure.batch.processors.VisaTransactionProcessor - Transacción TXN005 no válida para Visa
+2026-01-08T20:48:54,471 [SPRING_BATCH] [FICOHSA] [JOB-1] INFO  com.ficohsa.salientes.infrastructure.batch.writers.FileVisaWriter - No hay archivos Visa para escribir
+2026-01-08T20:49:24,601 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO STEP: generateVisaFileStep
+2026-01-08T20:49:24,630 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO JOB: visaFileGenerationJob
+2026-01-08T20:49:55,183 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO STEP: generateVisaFileStep
+2026-01-08T20:49:55,211 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO JOB: visaFileGenerationJob
+2026-01-08T20:55:33,797 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO STEP: generateVisaFileStep
+2026-01-08T20:55:33,825 [] [] [] INFO  com.ficohsa.salientes.infrastructure.batch.jobs.VisaFileGenerationJob - ✅ CONFIGURANDO JOB: visaFileGenerationJob

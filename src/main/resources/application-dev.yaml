@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: salientes
+  
+  datasource:
+    url: jdbc:h2:mem:visadb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ''
+  
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema-h2.sql
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  batch:
+    jdbc:
+      initialize-schema: always
+    job:
+      enabled: false  # IMPORTANTE: Desactiva ejecución automática
+      names: visaFileGenerationJob  # Nombre correcto del job
+  
+  quartz:
+    job-store-type: jdbc
+    jdbc:
+      initialize-schema: always
+    # Configuración del scheduler
+    properties:
+      org.quartz.scheduler.instanceName: SalientesScheduler
+      org.quartz.scheduler.instanceId: AUTO
+      org.quartz.threadPool.threadCount: 5
+      org.quartz.jobStore.misfireThreshold: 60000
+      org.quartz.jobStore.isClustered: false

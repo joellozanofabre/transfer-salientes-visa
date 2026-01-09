@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" monitorInterval="30">
+    <Properties>
+        <Property name="LOG_PATTERN">%d{ISO8601} [%X{scheduler}] [%X{clientId}] [%X{executionId}] %-5level %logger{36} - %msg%n</Property>
+        <Property name="LOG_JSON_PATTERN">{"timestamp":"%d{ISO8601}","level":"%level","logger":"%logger","thread":"%thread","message":"%msg","context":{"scheduler":"%X{scheduler}","clientId":"%X{clientId}","executionId":"%X{executionId}"}}%n</Property>
+        <Property name="LOG_DIR">./logs</Property>
+        <!-- QUITA LA REFERENCIA CIRCULAR -->
+        <Property name="LOG_LEVEL">INFO</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
+        </Console>
+
+        <!-- File Appender Principal -->
+        <RollingFile name="FileAppender" fileName="${LOG_DIR}/salientes.log"
+                     filePattern="${LOG_DIR}/salientes-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+
+        <!-- Appender Batch -->
+        <RollingFile name="BatchAppender" fileName="${LOG_DIR}/batch.log"
+                     filePattern="${LOG_DIR}/batch-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+        
+        <!-- Appender Business -->
+        <RollingFile name="BusinessAppender" fileName="${LOG_DIR}/business.log"
+                     filePattern="${LOG_DIR}/business-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+        
+        <!-- Appender Error -->
+        <RollingFile name="ErrorAppender" fileName="${LOG_DIR}/error.log"
+                     filePattern="${LOG_DIR}/error-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+            <Filters>
+                <ThresholdFilter level="ERROR" onMatch="ACCEPT" onMismatch="DENY"/>
+            </Filters>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- Logger BATCH (INFO level) -->
+        <Logger name="com.ficohsa.salientes.infrastructure.batch" level="INFO" additivity="false">
+            <AppenderRef ref="BatchAppender"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+        
+        <!-- Logger BUSINESS (INFO level) -->
+        <Logger name="com.ficohsa.salientes.application" level="INFO" additivity="false">
+            <AppenderRef ref="BusinessAppender"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+        
+        <!-- Logger raíz -->
+        <Root level="INFO">
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>
